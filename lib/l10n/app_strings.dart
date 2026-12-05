@@ -84,13 +84,13 @@ class AppStrings {
   String get probLbl => _t('Logit-model ehtimolligi (P)', 'Логит-вероятность (P)', 'Logit Model Probability (P)');
   String get probSub => _t('Binar logistik regressiya', 'Бинарная логистическая регрессия', 'Binary logistic regression');
   String get obsLbl => _t('Kogortadagi samarasizlik', 'Неэффективность в когорте', 'Observed Cohort Failure');
-  String get snbPrefix => _t('SNB darajasida: ', 'На уровне МЕ: ', 'Renal unit level: ');
+  String get snbPrefix => _t('SNB darajasida: ', 'На уровне ПЕ: ', 'Renal unit level: ');
 
   String get copyBtn => _t('Protokol matnini nusxalash', 'Копировать для протокола', 'Copy Protocol Summary');
   String get copiedToast => _t('Protokol matni buferga nusxalandi!', 'Текст протокола скопирован в буфер обмена!', 'Protocol summary copied to clipboard!');
   String get footer => _t(
         'Bolalar milliy tibbiyot markazi tadqiqoti asosida: n = 197 bemor (290 SNB), AUC = 0,701–0,731, Hosmer–Lemeshow p = 0,175–0,361.',
-        'На основе исследования НДМЦ: n = 197 пациентов (290 МЕ), AUC = 0,701–0,731, Хосмер–Лемешоу p = 0,175–0,361.',
+        'На основе исследования НДМЦ: n = 197 пациентов (290 ПЕ), AUC = 0,701–0,731, Хосмер–Лемешоу p = 0,175–0,361.',
         'Based on NCMC cohort: n = 197 patients (290 RUs), AUC = 0.701–0.731, Hosmer–Lemeshow p = 0.175–0.361.',
       );
 
@@ -115,7 +115,7 @@ class AppStrings {
     } else if (totalScore >= 5) {
       return _t(
         'SNB skrining chegarasidan oshgan (≥5 ball): Sezgirlik 66,7%, O‘z.x 62,5%',
-        'Превышен порог скрининга МЕ (≥5 баллов): Чувствительность 66,7%, Спец. 62,5%',
+        'Превышен порог скрининга ПЕ (≥5 баллов): Чувствительность 66,7%, Спец. 62,5%',
         'Exceeds RU screening cut-off (≥5 pts): Sensitivity 66.7%, Specificity 62.5%',
       );
     }
@@ -251,7 +251,7 @@ class AppStrings {
       default:
         return _t(
           'SNB — siydik nayi birligi (har bir alohida buyrak-siydik nayi). NPV — salbiy prognostik qiymat (past xavfda operatsiya muvaffaqiyatli o‘tish ehtimoli).',
-          'МЕ — мочеточниковая единица (при двустороннем ПМР у 1 ребенка 2 МЕ). NPV — отрицательная прогностическая ценность (вероятность успеха при низком риске).',
+          'ПЕ — почечная единица (при двустороннем ПМР у 1 ребенка 2 ПЕ). NPV — отрицательная прогностическая ценность (вероятность успеха при низком риске).',
           'RU — renal unit (individual ureteral unit; bilateral VUR = 2 RUs). NPV — negative predictive value (likelihood of surgical success in low-risk scores).',
         );
     }
@@ -283,7 +283,7 @@ class AppStrings {
           ),
         ),
         GlossaryItem(
-          _t('SNB', 'МЕ', 'RU'),
+          _t('SNB', 'ПЕ', 'RU'),
           _t(
             'Siydik nayi birligi (ikki tomonlama QSRda 1 bemorda 2 ta SNB hisoblanadi).',
             'Мочеточниковая единица (каждый отдельный мочеточник при расчете эффективности).',
