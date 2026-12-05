@@ -26,9 +26,9 @@ class AppStrings {
 
   String get appTitle => 'VURx-Redo';
   String get subtitle => _t(
-        'Bolalar milliy tibbiyot markazi | PhD tadqiqot modeli asosida',
-        'Национальный детский медицинский центр | На основе PhD модели',
-        'National Children\'s Medical Center | PhD Clinical Prediction Model',
+        'Bolalar milliy tibbiyot markazi',
+        'Национальный детский медицинский центр',
+        'National Children\'s Medical Center | Clinical Prediction Model',
       );
   String get abbrBtn => _t('Qisqartmalar', 'Сокращения', 'Abbreviations');
   String get abbrTitle => _t(
@@ -39,9 +39,9 @@ class AppStrings {
   String get closeBtn => _t('Yopish', 'Закрыть', 'Close');
   String get resetBtn => _t('Tozalash', 'Сбросить', 'Reset');
 
-  String get step1 => _t('Poliklinika bosqichi', 'Поликлинический этап', 'Outpatient Assessment');
+  String get step1 => _t('Klinik va anamnestik omillar', 'Клинико-анамнестические факторы', 'Outpatient Assessment');
   String get max4 => _t('Maks. 4 ball', 'Макс. 4 балла', 'Max 4 pts');
-  String get step2 => _t('Sistoskopiya bosqichi', 'Цистоскопический этап', 'Cystoscopy Assessment');
+  String get step2 => _t('Sistoskopiya topilmalari', 'Цистоскопические находки', 'Cystoscopy Assessment');
   String get max5 => _t('Maks. 5 ball', 'Макс. 5 баллов', 'Max 5 pts');
   String get step3 => _t('Qo‘shimcha klinik ko‘rsatkichlar', 'Дополнительные клинические параметры', 'Additional Clinical Modifiers');
   String get modPill => _t('Taktik omillar', 'Тактические факторы', 'Tactical Factors');
@@ -59,7 +59,7 @@ class AppStrings {
   String get ops0 => _t('0–1 marta', '0–1 раз', '0–1 prior');
   String get ops2 => _t('≥ 2 marta', '≥ 2 раз', '≥ 2 prior');
 
-  String get hydroLbl => _t('Siydik nayi og‘izchasi gidrodistensiyasi', 'Гидродистензия устья мочеточника', 'Ureteral Orifice Hydrodistention');
+  String get hydroLbl => _t('Siydik nayi og‘izchasi gidrodistensiyasi', 'Гидродистенция устья мочеточника', 'Ureteral Orifice Hydrodistention');
   String get latLbl => _t('Siydik nayi og‘izchasi lateralizatsiyasi', 'Латерализация устья мочеточника', 'Ureteral Orifice Lateralization');
   String get ortho => _t('Ortotopik', 'Ортотопическое', 'Orthotopic');
   String get later => _t('Laterallashgan', 'Латерализованное', 'Lateralized');
@@ -89,9 +89,9 @@ class AppStrings {
   String get copyBtn => _t('Protokol matnini nusxalash', 'Копировать для протокола', 'Copy Protocol Summary');
   String get copiedToast => _t('Protokol matni buferga nusxalandi!', 'Текст протокола скопирован в буфер обмена!', 'Protocol summary copied to clipboard!');
   String get footer => _t(
-        'Bolalar milliy tibbiyot markazi (Toshkent) tadqiqoti asosida: n = 197 bemor (290 SNB), AUC = 0,701–0,731, Hosmer–Lemeshow p = 0,175–0,361.',
-        'На основе исследования НДМЦ (Ташкент): n = 197 пациентов (290 МЕ), AUC = 0,701–0,731, Хосмер–Лемешоу p = 0,175–0,361.',
-        'Based on NCMC (Tashkent) cohort: n = 197 patients (290 RUs), AUC = 0.701–0.731, Hosmer–Lemeshow p = 0.175–0.361.',
+        'Bolalar milliy tibbiyot markazi tadqiqoti asosida: n = 197 bemor (290 SNB), AUC = 0,701–0,731, Hosmer–Lemeshow p = 0,175–0,361.',
+        'На основе исследования НДМЦ: n = 197 пациентов (290 МЕ), AUC = 0,701–0,731, Хосмер–Лемешоу p = 0,175–0,361.',
+        'Based on NCMC cohort: n = 197 patients (290 RUs), AUC = 0.701–0.731, Hosmer–Lemeshow p = 0.175–0.361.',
       );
 
   String tierTitle(RiskTier tier) {
