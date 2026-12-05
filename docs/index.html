@@ -743,7 +743,7 @@
           <h1>VURx-Redo</h1>
           <span class="scale-badge">0–9 SCALE</span>
         </div>
-        <div class="brand-sub" id="t-subtitle">Bolalar milliy tibbiyot markazi | PhD tadqiqot modeli asosida</div>
+        <div class="brand-sub" id="t-subtitle">Bolalar milliy tibbiyot markazi</div>
       </div>
     </div>
     <div class="header-actions">
@@ -769,7 +769,7 @@
       <div class="card-header">
         <div class="card-title-wrap">
           <span class="step-num">1</span>
-          <h2 class="card-title" id="t-step1">Poliklinika bosqichi</h2>
+          <h2 class="card-title" id="t-step1">Klinik va anamnestik omillar</h2>
         </div>
         <span class="max-pill" id="t-max4">Maks. 4 ball</span>
       </div>
@@ -827,7 +827,7 @@
       <div class="card-header">
         <div class="card-title-wrap">
           <span class="step-num">2</span>
-          <h2 class="card-title" id="t-step2">Sistoskopiya bosqichi</h2>
+          <h2 class="card-title" id="t-step2">Sistoskopiya topilmalari</h2>
         </div>
         <span class="max-pill" id="t-max5">Maks. 5 ball</span>
       </div>
@@ -1018,7 +1018,7 @@ const ARC_LEN = 157.08;
 
 const I18N = {
   uz: {
-    subtitle: "Bolalar milliy tibbiyot markazi | PhD tadqiqot modeli asosida",
+    subtitle: "Bolalar milliy tibbiyot markazi",
     abbrBtn: "Qisqartmalar",
     abbrTitle: "Qisqartmalar va atamalar izohi",
     tips: {
@@ -1040,8 +1040,8 @@ const I18N = {
       ["ROC / AUC", "Prognozlash modelining aniqlik ko‘rsatkichi (0,70–0,80 — yaxshi klinik ajratish kuchi)."]
     ],
     reset: "Tozalash",
-    step1: "Poliklinika bosqichi", max4: "Maks. 4 ball",
-    step2: "Sistoskopiya bosqichi", max5: "Maks. 5 ball",
+    step1: "Klinik va anamnestik omillar", max4: "Maks. 4 ball",
+    step2: "Sistoskopiya topilmalari", max5: "Maks. 5 ball",
     step3: "Qo‘shimcha klinik ko‘rsatkichlar", mod: "Taktik omillar",
     ageLbl: "Bemor yoshi (oylarda)", mo: "oy", yr: "yil", ageRule: "> 60 oy (+1 ball)",
     sexLbl: "Bemor jinsi", male: "O‘g‘il bola", female: "Qiz bola",
@@ -1058,7 +1058,7 @@ const I18N = {
     obsLbl: "Kogortadagi samarasizlik", snbPrefix: "SNB darajasida: ",
     copy: "Protokol matnini nusxalash", print: "Chop etish / PDF",
     copied: "Protokol matni buferga nusxalandi!",
-    footer: "Bolalar milliy tibbiyot markazi (Toshkent) tadqiqoti asosida: n = 197 bemor (290 SNB), AUC = 0,701–0,731, Hosmer–Lemeshow p = 0,175–0,361.",
+    footer: "Bolalar milliy tibbiyot markazi tadqiqoti asosida: n = 197 bemor (290 SNB), AUC = 0,701–0,731, Hosmer–Lemeshow p = 0,175–0,361.",
     tiers: { low: "PAST XAVF (0–2 BALL)", mid: "O‘RTA XAVF (3–5 BALL)", high: "YUQORI XAVF (6–9 BALL)" },
     zones: {
       ok: "Past xavf zonasi: Salbiy prognostik qiymat NPV 94,0–96,6%",
@@ -1086,20 +1086,20 @@ const I18N = {
     highGradeBody: "Yuqori darajali (IV–V) QSRda takroriy endoskopik korreksiya tavsiya etilmaydi (samarasizlik yuqori, V darajada 0%). Nefroskleroz progressiyalanishining oldini olish maqsadida radikal ochiq siydik nayi reimplantatsiyasi (Kohen / Politano-Leadbetter; samaradorlik 94,9%) mutlaq tanlov usuli hisoblanadi."
   },
   ru: {
-    subtitle: "Национальный детский медицинский центр | На основе PhD модели",
+    subtitle: "Национальный детский медицинский центр",
     abbrBtn: "Сокращения",
     abbrTitle: "Словарь сокращений и терминов",
     tips: {
-      hydro: "Цистоскопическая гидродистензия: H0 — устье не открывается; H1 — открывается только устье; H2 — виден интрамуральный тоннель; H3 — виден экстравезикальный мочеточник.",
+      hydro: "Цистоскопическая гидродистенция: H0 — устье не открывается; H1 — открывается только устье; H2 — виден интрамуральный тоннель; H3 — виден экстравезикальный мочеточник.",
       bbd: "ДМПК (дисфункция мочевого пузыря и кишечника) — запоры, императивные позывы, недержание или остаточная моча. Требует 3–6 мес терапии до операции.",
       dmsa: "Статическая нефросцинтиграфия 99mTc-DMSA: раздельная функция почки ≤40% указывает на рубцовые изменения паренхимы (нефросклероз).",
-      obs: "МЕ — мочеточниковая единица (при двустороннем ПМР у 1 ребенка 2 МЕ). NPV — отрицательная прогностическая ценность (вероятность успеха при низком риске)."
+      obs: "ПЕ — почечная единица (при двустороннем ПМР у 1 ребенка 2 ПЕ). NPV — отрицательная прогностическая ценность (вероятность успеха при низком риске)."
     },
     glossary: [
       ["ПМР", "Пузырно-мочеточниковый рефлюкс (обратный заброс мочи из мочевого пузыря в почку)."],
       ["МЦУГ", "Микционная цистоуретрография — рентгенологический метод определения степени ПМР (I–V)."],
       ["H0–H3", "Степени цистоскопической гидродистензии устья: H0–H1 (норма/легкая), H2–H3 (зияние устья — ведущий предиктор рецидива)."],
-      ["МЕ", "Мочеточниковая единица (каждый отдельный мочеточник при расчете эффективности)."],
+      ["ПЕ", "Почечная единица (каждый отдельный мочеточник при расчете эффективности)."],
       ["ЭК", "Эндоскопическая коррекция — введение объемообразующего геля под устье (STING, HIT, Double HIT)."],
       ["РМ", "Реимплантация мочеточника — радикальная открытая антирефлюксная операция (Коэн, Политано-Ледбеттер)."],
       ["ДМПК", "Дисфункция мочевого пузыря и кишечника (запоры, гиперактивный мочевой пузырь, дисфункциональное мочеиспускание)."],
@@ -1108,13 +1108,13 @@ const I18N = {
       ["ROC / AUC", "Показатель точности прогностической модели (0,70–0,80 — хорошая клиническая дискриминация)."]
     ],
     reset: "Сбросить",
-    step1: "Поликлинический этап", max4: "Макс. 4 балла",
-    step2: "Цистоскопический этап", max5: "Макс. 5 баллов",
+    step1: "Клинико-анамнестические факторы", max4: "Макс. 4 балла",
+    step2: "Цистоскопические находки", max5: "Макс. 5 баллов",
     step3: "Дополнительные клинические параметры", mod: "Тактические факторы",
     ageLbl: "Возраст пациента (в месяцах)", mo: "мес", yr: "лет", ageRule: "> 60 мес (+1 балл)",
     sexLbl: "Пол пациента", male: "Мальчик", female: "Девочка",
     opsLbl: "Предшествующие антирефлюксные операции", ops0: "0–1 раз", ops2: "≥ 2 раз",
-    hydroLbl: "Гидродистензия устья мочеточника",
+    hydroLbl: "Гидродистенция устья мочеточника",
     latLbl: "Латерализация устья мочеточника", ortho: "Ортотопическое", later: "Латерализованное",
     gradeLbl: "Степень ПМР (МЦУГ)", gradeNote: "Тактический фактор • Без баллов",
     bbdLbl: "Дисфункция мочевого пузыря и кишечника (ДМПК)", no: "Нет", yes: "Есть",
@@ -1126,11 +1126,11 @@ const I18N = {
     obsLbl: "Неэффективность в когорте", snbPrefix: "На уровне МЕ: ",
     copy: "Копировать для протокола", print: "Печать / PDF",
     copied: "Текст протокола скопирован в буфер обмена!",
-    footer: "На основе исследования НДМЦ (Ташкент): n = 197 пациентов (290 МЕ), AUC = 0,701–0,731, Хосмер–Лемешоу p = 0,175–0,361.",
+    footer: "На основе исследования НДМЦ: n = 197 пациентов (290 ПЕ), AUC = 0,701–0,731, Хосмер–Лемешоу p = 0,175–0,361.",
     tiers: { low: "НИЗКИЙ РИСК (0–2 БАЛЛА)", mid: "СРЕДНИЙ РИСК (3–5 БАЛЛОВ)", high: "ВЫСОКИЙ РИСК (6–9 БАЛЛОВ)" },
     zones: {
       ok: "Зона низкого риска: Отрицательная прогностическая ценность NPV 94,0–96,6%",
-      snb: "Превышен порог скрининга МЕ (≥5 баллов): Чувствительность 66,7%, Спец. 62,5%",
+      snb: "Превышен порог скрининга ПЕ (≥5 баллов): Чувствительность 66,7%, Спец. 62,5%",
       pt: "Порог радикального решения (≥7 баллов): Специфичность 87,1%, Точность 83,8%"
     },
     recTitles: {
@@ -1140,21 +1140,21 @@ const I18N = {
       high: "Клиническая рекомендация: Открытая реимплантация мочеточника"
     },
     recBodies: {
-      low: "Риск рецидива низкий. Рекомендуется малоинвазивная модифицированная эндоскопическая коррекция (HIT / HIT+STING, объем ≥ 0,8 мл) или активное наблюдение при I–II степени.",
-      mid: "Средняя группа риска (3–5 баллов). По данным DMSA и цистоскопии индивидуально выбирается комбинированная ЭК (HIT+STING, ≥ 0,8 мл) или открытая реимплантация мочеточника.",
-      midBbd: "Необходима 3–6-месячная таргетная коррекция ДМПК до операции. Затем по данным DMSA и цистоскопии индивидуально выбирается комбинированная ЭК (HIT+STING, ≥ 0,8 мл) или открытая РМ.",
+      low: "Риск рецидива низкий. Рекомендуется малоинвазивная модифицированная эндоскопическая коррекция (HIT / HIT + STING, объем ≥ 0,8 мл) или активное наблюдение при I–II степени.",
+      mid: "Средняя группа риска (3–5 баллов). По данным DMSA и цистоскопии индивидуально выбирается комбинированная ЭК (HIT + STING, ≥ 0,8 мл) или открытая реимплантация мочеточника.",
+      midBbd: "Необходима 3–6-месячная таргетная коррекция ДМПК до операции. Затем по данным DMSA и цистоскопии индивидуально выбирается комбинированная ЭК (HIT + STING, ≥ 0,8 мл) или открытая РМ.",
       high: "Следует отказаться от повторных неэффективных эндоинъекций в пользу радикальной открытой реимплантации мочеточника (Коэн / Политано-Ледбеттер; эффективность 94,9%)."
     },
     bbdAlert: "ВНИМАНИЕ (ДМПК): Необходимо отложить операцию на 3–6 месяцев и провести таргетную терапию (М-холиноблокаторы, БОС-терапия, лечение запоров)!",
     dmsaAlert: "НЕФРОПРОТЕКЦИЯ: Выявлен нефросклероз (DMSA ≤40%). При высокой степени или рецидиве не откладывайте радикальную коррекцию.",
     gradeAlert: "ВЫСОКАЯ СТЕПЕНЬ ПМР (IV–V): Эффективность повторной ЭК резко снижается (при V степени — 0%), предпочтительна радикальная открытая реимплантация!",
     low12Title: "Клиническая рекомендация: Активное наблюдение или 1-кратная ЭК",
-    low12Body: "При I–II степени ПМР и низком риске (0–2 балла; NPV 94,0–96,6%) при отсутствии фебрильных ИМП рекомендуется активное наблюдение или однократная модифицированная ЭК (HIT / HIT+STING, ≥ 0,8 мл).",
+    low12Body: "При I–II степени ПМР и низком риске (0–2 балла; NPV 94,0–96,6%) при отсутствии фебрильных ИМП рекомендуется активное наблюдение или однократная модифицированная ЭК (HIT / HIT + STING, ≥ 0,8 мл).",
     highGradeTitle: "Клиническая рекомендация: Открытая реимплантация мочеточника (IV–V ст.)",
     highGradeBody: "При ПМР высокой степени (IV–V) эндоскопическая коррекция не рекомендуется ввиду крайне низкой эффективности (при V степени — 0%). Для профилактики нефросклероза методом выбора является радикальная открытая реимплантация мочеточника (Коэн / Политано-Ледбеттер; эффективность 94,9%)."
   },
   en: {
-    subtitle: "National Children's Medical Center | PhD Clinical Prediction Model",
+    subtitle: "National Children's Medical Center | Clinical Prediction Model",
     abbrBtn: "Abbreviations",
     abbrTitle: "Glossary of Abbreviations & Terms",
     tips: {
@@ -1176,7 +1176,7 @@ const I18N = {
       ["ROC / AUC", "Receiver Operating Characteristic / Area Under Curve (0.70–0.80 indicates good clinical discrimination)."]
     ],
     reset: "Reset",
-    step1: "Outpatient Assessment", max4: "Max 4 pts",
+    step1: "Clinical & History Factors", max4: "Max 4 pts",
     step2: "Cystoscopy Assessment", max5: "Max 5 pts",
     step3: "Additional Clinical Modifiers", mod: "Tactical Factors",
     ageLbl: "Patient Age (months)", mo: "mos", yr: "yrs", ageRule: "> 60 mos (+1 pt)",
