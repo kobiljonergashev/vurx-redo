@@ -284,8 +284,14 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
             borderRadius: BorderRadius.circular(11),
             border: Border.all(color: Colors.white.withOpacity(0.22)),
           ),
-          child: const Icon(Icons.medical_services_outlined,
-              color: Colors.white, size: 22),
+          child: ClipRRect(
+            borderRadius: BorderRadius.circular(10),
+            child: Image.asset(
+              'assets/logo.png',
+              fit: BoxFit.cover,
+            ),
+        ),
+
         ),
         const SizedBox(width: 12),
         Flexible(
