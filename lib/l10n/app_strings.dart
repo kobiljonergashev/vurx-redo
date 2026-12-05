@@ -286,7 +286,7 @@ class AppStrings {
           _t('SNB', 'ПЕ', 'RU'),
           _t(
             'Siydik nayi birligi (ikki tomonlama QSRda 1 bemorda 2 ta SNB hisoblanadi).',
-            'Мочеточниковая единица (каждый отдельный мочеточник при расчете эффективности).',
+            'Почечная единица (каждый отдельный мочеточник при расчете эффективности).',
             'Renal unit (each individual ureteral unit evaluated for reflux resolution).',
           ),
         ),
