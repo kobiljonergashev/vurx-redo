@@ -1,0 +1,19 @@
+name: vurx_redo
+description: VURx-Redo v6 - Pediatric Recurrent Vesicoureteral Reflux Clinical Risk Calculator (Windows & Android, UZ/RU/EN).
+publish_to: 'none'
+version: 1.6.0+6
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
